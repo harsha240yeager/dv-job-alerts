@@ -914,6 +914,7 @@
 "li:4505210295",
 "li:4505214101",
 "li:4505215090",
+"li:4505875055",
 "li:4505928942",
 "wd:broadcom:R024030",
 "wd:broadcom:R024254",
@@ -1255,6 +1256,7 @@
 "wd:micron:JR120382",
 "wd:micron:JR120384",
 "wd:micron:JR120387",
+"wd:micron:JR120917",
 "wd:micron:JR120918",
 "wd:micron:JR88173",
 "wd:micron:JR89935",
@@ -1426,6 +1428,7 @@
 "wd:nvidia:JR2029944",
 "wd:nvidia:JR2030558",
 "wd:nvidia:JR2030580",
+"wd:nvidia:JR2031152",
 "wd:nvidia:JR2031479",
 "wd:nvidia:JR2031897"
 ]
